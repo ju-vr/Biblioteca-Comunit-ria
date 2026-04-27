@@ -1,0 +1,97 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    padding: 20px;
+}
+
+/* TÍTULO */
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* LISTA */
+#resultadosBusca {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARD */
+.card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    padding: 12px;
+    border-left: 6px solid #6c63ff; /* roxinho bonito */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+/* HOVER LEVE */
+.card:hover {
+    background: #f7f8ff;
+}
+
+/* IMAGEM */
+.card img {
+    width: 70px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 15px;
+    border-radius: 6px;
+}
+
+/* TEXTO */
+.card h3 {
+    font-size: 16px;
+    color: #222;
+}
+
+.card p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* STATUS */
+.disponivel {
+    color: #2e7d32; /* verde bonito */
+    font-weight: bold;
+}
+
+.indisponivel {
+    color: #c62828; /* vermelho mais suave */
+    font-weight: bold;
+}
+
+/* BOTÃO */
+button {
+    margin-left: auto;
+    padding: 7px 12px;
+    border: none;
+    background: #6c63ff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* HOVER BOTÃO */
+button:hover {
+    background: #574fd6;
+}
+
+/* DESABILITADO */
+button:disabled {
+    background: #b0b0b0;
+    cursor: not-allowed;
+}
